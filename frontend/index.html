@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Spy Camera Detector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Spy Camera Detector</h1>
+  <p>Use your camera to detect IR/glint hotspots</p>
+
+  <video id="camera" autoplay playsinline></video>
+  <canvas id="canvas"></canvas>
+  <div id="status">Initializing...</div>
+  <button id="snapshotBtn">Take Snapshot</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+  <script src="detector.js"></script>
+</body>
+</html>
